@@ -1,0 +1,242 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#00050d;
+    font-family:Arial, sans-serif;
+}
+
+.prime-navbar{
+    background:#00050d;
+    height:70px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.logo:hover{
+    color:white;
+}
+
+.nav-link{
+    color:#c7c7c7 !important;
+    font-size:16px;
+    font-weight:500;
+    margin-right:10px;
+}
+
+.nav-link:hover{
+    color:white !important;
+}
+
+.nav-link.active{
+    color:white !important;
+}
+
+.nav-icon{
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.join-btn{
+    background:#1da1f2;
+    color:white;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.join-btn:hover{
+    background:#0d8ee0;
+}
+
+.profile{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#1f2937;
+}
+.carousel{
+    position: relative;
+}
+
+.carousel-item{
+    position: relative;
+}
+
+.carousel-item img{
+    height: 85vh;
+    object-fit: cover;
+    filter: brightness(85%);
+}
+
+/* Prime Video style dark gradient */
+.carousel-item::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,0.95) 5%,
+        rgba(0,0,0,0.4) 40%,
+        rgba(0,0,0,0) 70%
+    );
+}
+
+.carousel-caption{
+    position: absolute;
+    left: 70px !important;
+    right: auto !important;
+    bottom: 70px;
+    text-align: left;
+    z-index: 2;
+}
+
+/* Join Prime button */
+.join{
+    background: white;
+    color: black;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.join:hover{
+    transform: scale(1.05);
+}
+
+/* Plus & Info buttons */
+.plus,
+.info{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 20px;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.plus:hover,
+.info:hover{
+    background: white;
+    color: black;
+}
+
+/* Carousel arrows */
+.carousel-control-prev,
+.carousel-control-next{
+    width: 6%;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+    width: 40px;
+    height: 40px;
+    background-size: 100%;
+}
+
+/* Indicators */
+.carousel-indicators button{
+    width: 10px !important;
+    height: 10px !important;
+    border-radius: 50%;
+    margin: 0 5px !important;
+}
+.movie-title{
+    color: white;
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.container{
+    width: 80%;
+    margin: 50px auto;
+}
+
+.section-title{
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.slider{
+    display: flex;
+    gap: 40px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 20px 30px;
+}
+
+.slider::-webkit-scrollbar{
+    display: none;
+}
+
+.card{
+    position: relative;
+    flex-shrink: 0;
+    width: 220px;
+    height: 310px;
+    transition: 0.3s ease;
+}
+
+.card:hover{
+    transform: scale(1.08);
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.prime-footer{
+    background-color: #222222;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.footer-logo img{
+    width: 110px;
+    margin-bottom: 15px;
+}
+
+.footer-links{
+    margin-bottom: 10px;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: #79b8f3;
+    font-size: 15px;
+    margin: 0 12px;
+}
+
+.footer-links a:hover{
+    color: white;
+}
+
+.copyright{
+    color: #8197a4;
+    font-size: 14px;
+    margin-top: 8px;
+}
